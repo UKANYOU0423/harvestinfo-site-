@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>8186 - IT Solutions by Harvest</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { height: 100%; width: 100%; }
+    body { font-family: 'Segoe UI', 'Noto Sans JP', sans-serif; background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%); color: #e2e8f0; overflow-x: hidden; }
+    .app-wrapper { width: 100%; min-height: 100vh; display: flex; flex-direction: column; }
+    nav { position: sticky; top: 0; z-index: 50; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(148, 163, 184, 0.1); padding: 1rem 2rem; }
+    .nav-content { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+    .logo-text { font-size: 1.5rem; font-weight: 900; background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; font-size: 0.95rem; transition: color 0.3s ease; }
+    .nav-links a:hover { color: #3b82f6; }
+    .hero { position: relative; padding: 6rem 2rem; text-align: center; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+    .hero h1 { font-size: 3.5rem; font-weight: 900; margin-bottom: 1rem; }
+    .hero h1 span { background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #06b6d4 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .cta-button { display: inline-block; padding: 0.75rem 2rem; background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%); color: white; text-decoration: none; border-radius: 0.5rem; font-weight: 600; box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3); }
+    .philosophy { padding: 4rem 2rem; background: rgba(30, 41, 59, 0.6); }
+    .philosophy-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 1000px; margin: 0 auto; }
+    .philosophy-card { padding: 2rem; background: rgba(59, 130, 246, 0.05); border: 1px solid rgba(59, 130, 246, 0.2); border-radius: 1rem; }
+    .services { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .service-card { padding: 2rem; background: rgba(30, 41, 59, 0.8); border: 1px solid rgba(139, 92, 246, 0.2); border-radius: 1rem; transition: all 0.3s; }
+    .service-card:hover { transform: translateY(-8px); border-color: #3b82f6; }
+    footer { padding: 2rem; text-align: center; color: #94a3b8; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="app-wrapper">
+    <nav><div class="nav-content"><div class="logo-text">8186</div><ul class="nav-links"><li><a href="#philosophy">方針</a></li><li><a href="#services">業務</a></li></ul></div></nav>
+    <section class="hero">
+      <h1>最先端のIT <span>ソリューション</span></h1>
+      <p style="color:#94a3b8; margin-bottom:2rem;">Harvest株式会社が提供する、カスタム開発からクラウドサービスまで。</p>
+      <a href="#services" class="cta-button">サービスを見る</a>
+    </section>
+    <section class="philosophy" id="philosophy">
+      <h2 style="text-align:center; font-size:2rem; margin-bottom:2rem;">経営方針</h2>
+      <div class="philosophy-cards">
+        <div class="philosophy-card"><h3>利他利己</h3><p>クライアントの成功と私たちの成長を同時に実現。</p></div>
+        <div class="philosophy-card"><h3>自由平等</h3><p>多様な価値観を尊重し、機会を提供。</p></div>
+        <div class="philosophy-card"><h3>共同富裕</h3><p>ステークホルダー全体との共栄を目指す。</p></div>
+      </div>
+    </section>
+    <section class="services" id="services">
+      <h2 style="text-align:center; font-size:2rem; margin-bottom:2rem;">事業内容</h2>
+      <div class="services-grid">
+        <div class="service-card"><h3>カスタム開発</h3><p>小規模から大規模まで柔軟に対応。</p></div>
+        <div class="service-card"><h3>Python・RPA開発</h3><p>業務効率を大幅に改善。</p></div>
+        <div class="service-card"><h3>案件紹介</h3><p>フリーランスの働き方を支援。</p></div>
+      </div>
+    </section>
+    <footer><p>© 2026 Harvest株式会社</p></footer>
+  </div>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
